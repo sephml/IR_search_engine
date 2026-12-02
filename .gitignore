@@ -29,3 +29,5 @@ www/py/cord/*-subset/document_parses/*
 www/py/cord/*-subset/document_parses/pdf_json/*
 !www/py/cord/*-subset/document_parses/pdf_json/*
 
+# local environment
+.env
